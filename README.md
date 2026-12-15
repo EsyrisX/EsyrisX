@@ -21,7 +21,7 @@
 
 ### 🚀 Featured project
 
-**[MarkLite](https://github.com/USERNAME/marklite)** · A lightweight, open-source desktop Markdown editor built with **Tauri 2** (Rust) and **TypeScript**.
+**[MarkLite](https://github.com/EsyrisX/marklite)** · A lightweight, open-source desktop Markdown editor built with **Tauri 2** (Rust) and **TypeScript**.
 Fast, minimal, distraction-free. Currently in active development.
 
 ### 🎯 Currently
@@ -33,7 +33,7 @@ Fast, minimal, distraction-free. Currently in active development.
 ---
 
 <p align="center">
-  <a href="https://github.com/USERNAME?tab=repositories">
+  <a href="https://github.com/EsyrisX?tab=repositories">
     <img src="https://img.shields.io/badge/Explore-my%20repos-24292e?style=for-the-badge&logo=github" alt="Repos" />
   </a>
 </p>
